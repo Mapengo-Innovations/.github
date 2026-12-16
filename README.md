@@ -1,14 +1,11 @@
-# .github
+<div align="center">
 
-Organisation-wide defaults and the public profile for **Mapengo Innovations**.
+<a href="https://www.mapengoinnovations.co.za">
+  <img src="assets/profile.svg" alt="Nhlovo Mathebula — Founder & Lead Engineer of Mapengo Innovations, a Johannesburg software engineering company building websites, mobile apps and the systems behind them." width="100%">
+</a>
 
-| Path | Purpose |
-|------|---------|
-| `profile/README.md` | The README shown on the organisation's profile page |
-| `profile/assets/` | Vector (SVG) artwork used by the profile, in dark and light variants |
-| `brand/` | Master avatar and social-preview artwork (SVG) |
-| `SECURITY.md` | Default security policy for every repository in the organisation |
-| `SUPPORT.md` | Default support routes |
-| `CONTRIBUTING.md` | Default contribution guide |
+<br>
 
-This repository must stay **public** for the profile README to be visible to everyone.
+**[Website](https://www.mapengoinnovations.co.za)** &nbsp;·&nbsp; **[Email](mailto:info@MapengoInnovations.co.za)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/nhlobo-mathebula)** &nbsp;·&nbsp; **[GitHub](https://github.com/Nhlobo)** &nbsp;·&nbsp; **[X](https://twitter.com/Nhlobo365)**
+
+</div>
